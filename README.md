@@ -1,2 +1,2 @@
 # github-actions-practice
-Github action practice myself
+The repository used to practice with CI/CD pipelines of github actions.
